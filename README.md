@@ -68,3 +68,4 @@
 ## Project notes
 - 2026-12-10: clarified setup and usage notes
 - 2026-12-10: clarified setup and usage notes
+- 2026-12-10: clarified setup and usage notes
